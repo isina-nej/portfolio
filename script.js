@@ -13,7 +13,7 @@ function render(){
  document.documentElement.lang=lang;document.documentElement.dir=lang==="fa"?"rtl":"ltr";
  document.querySelectorAll("[data-i]").forEach(e=>e.textContent=T[lang][e.dataset.i]||e.textContent);
  document.title=lang==="fa"?"سینا نژادحسینی — مهندس فول‌استک و موبایل":"Sina Nejadhoseini — Full-Stack & Mobile Engineer";
- const r=lang==="fa"?"../../portfolio-recode/resume-fa.pdf":"../../portfolio-recode/resume-en.pdf";
+ const r=lang==="fa"?"resume-fa.pdf":"resume-en.pdf";
  resumeBtn.href=r;resumeBtn2.href=r;
  projects.innerHTML=P.map((p,i)=>`<article class="card reveal in"><span class="num">0${i+1}</span><h3>${p.url?`<a href="${p.url}" target="_blank" rel="noopener">${p.n}</a>`:p.n}</h3><p>${p[lang]}</p><span class="tag">${p.tag}</span></article>`).join("");
  chips.innerHTML=SKILLS.map(s=>`<li>${s}</li>`).join("");
