@@ -20,7 +20,7 @@ function render(){
  const seq=SKILLS.map(s=>`<span>${s} ✦</span>`).join("");track.innerHTML=seq+seq;
  localStorage.setItem("lang",lang);
 }
-langBtn=document.getElementById("lang");langBtn.onclick=()=>{lang=lang==="fa"?"en":"fa";render()};
+langBtn=document.getElementById("lang");langBtn.onclick=()=>{lang=lang==="fa"?"en":"fa";nav.classList.remove("open");menu.setAttribute("aria-expanded","false");render()};
 const nav=document.getElementById("nav"),menu=document.getElementById("menu");
 menu.onclick=()=>{const o=nav.classList.toggle("open");menu.setAttribute("aria-expanded",o)};
 nav.querySelectorAll("a").forEach(a=>a.onclick=()=>nav.classList.remove("open"));
